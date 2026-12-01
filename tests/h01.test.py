@@ -1,3 +1,4 @@
+from approved_idec import MANIFEST as IDEC
 from approved_cipherlab import MANIFEST as CIPHERLAB
 from approved_rongta import MANIFEST as RONGTA
 from approved_cxdos import MANIFEST as CXDOS
@@ -20,7 +21,7 @@ class H01(unittest.TestCase):
   for p,h in M['baseFilesSha256'].items():self.assertEqual(sha(before_h01_bytes(p)),h,p)
   for p,h in M['newFileHashes'].items():self.assertEqual(sha(before_gtwin_bytes(p)),h,p)
   actual={str(p.relative_to(R)) for p in R.rglob('*') if p.is_file() and '.git' not in p.parts and '__pycache__' not in p.parts}
-  self.assertEqual(actual-(set(GTWIN['newPaths']) | (set(JQK['newPaths']) | (set(CXDOS['newPaths']) | (set(RONGTA['newPaths']) | set(CIPHERLAB['newPaths']))))),set(M['baseFilesSha256'])|set(M['newPaths']))
+  self.assertEqual(actual-(set(GTWIN['newPaths']) | (set(JQK['newPaths']) | (set(CXDOS['newPaths']) | (set(RONGTA['newPaths']) | (set(CIPHERLAB['newPaths']) | set(IDEC['newPaths'])))))),set(M['baseFilesSha256'])|set(M['newPaths']))
   self.assertEqual(set(M['newPaths'])-{'data/release-h01.json'},set(M['newFileHashes']))
   for p in actual:
    f=R/p;self.assertFalse(f.is_symlink());self.assertEqual(f.stat().st_nlink,1)

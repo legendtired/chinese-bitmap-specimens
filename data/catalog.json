@@ -19119,5 +19119,77 @@
       ],
       "checkedOn": "2026-12-01"
     }
+  },
+  {
+    "id": "idec_windoi_nv2_16",
+    "name": "和泉 IDEC WindO/I-NV2 · 16×16",
+    "family": "和泉 IDEC WindO/I-NV2",
+    "width": 16,
+    "height": 16,
+    "cellWidth": 16,
+    "cellHeight": 16,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "等线点阵"
+    ],
+    "uses": [
+      "设备界面"
+    ],
+    "specimen": "assets/specimens/idec_windoi_nv2_16.png",
+    "specimenWidth": 432,
+    "specimenHeight": 34,
+    "specimenSha256": "0eb825d6a5e50bfee2e713ec4214eeaba45b0938bdd001f757905e9f2b2f811f",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "０１２３４５６７８９　ＡａＢｂ　ＧｇＭｍ　！？：＋－．",
+    "sampleKind": "standard",
+    "sampleLabel": "IDEC WindO/I-NV2 工业触摸屏原厂软件内2017年原存16×16简体点阵；原生全角英数。",
+    "coverage": "全部6,763个非空GB2312汉字，7,445个GB2312 Unicode（含原空格、全角英数），169个未编码源槽。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "fullwidth-native",
+    "sourceUrl": "https://www.idec.com/en-apac/resources-documents/software-updates/automation-organizer-software",
+    "sourceLabel": "WindO/I-NV2 5.13 原厂软件",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "公开只展示固定短样图和资料说明，不分发完整字库、安装包或转换BDF。",
+    "provenance": "原厂安装包静态解包，Chinese.bin 文件日期2017-06-14；安装包保存时间2025-06-25。",
+    "notes": "268/269份现有BDF按共同汉字裁外空白比较，最高39/5724=0.6813%；HP-UX Sung42未取得。",
+    "layoutNote": "原始 Chinese.bin 16×16逐行LSB，每字32B；GB2312 从A1–A9区、B0–F7区94列连续存储，跳过AA–AF。原生全角英数同银行保留；其他独立语种银行未拼接。两行间2px；无外借字体。",
+    "nativeEvidence": {
+      "summary": "Chinese.bin，243648B，7,614槽，GB2312 6,763非空汉字。",
+      "sourceUrl": "https://www.idec.com/en-apac/resources-documents/software-updates/automation-organizer-software",
+      "storageCell": [
+        16,
+        16
+      ],
+      "bitsPerPixel": 1,
+      "sourceBitmapSlots": 7614,
+      "mappedUnicode": 7445,
+      "gb2312Han": 6763,
+      "sourceSha256": "a4c4597ee7830b0b4f8b3ae018f98e8cb5ad57b275eeea3fbafc3aeff7a4ee92"
+    },
+    "priority": 0,
+    "sourceIndex": 307,
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "仅提供原始来源及方法，不分发完整字库。",
+      "links": [
+        {
+          "label": "原厂软件归档下载页",
+          "url": "https://www.idec.com/en-apac/resources-documents/software-updates/automation-organizer-software",
+          "action": "source"
+        },
+        {
+          "label": "解析与核验说明",
+          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/idec_windoi_nv2_16.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-01"
+    }
   }
 ]

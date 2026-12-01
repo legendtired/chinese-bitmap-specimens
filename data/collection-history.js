@@ -339,6 +339,12 @@ window.FONT_COLLECTION_HISTORY = {
       "ids": [
         "cipherlab_8600_24"
       ]
+    },
+    {
+      "sourceManifest": "release-idec.json",
+      "ids": [
+        "idec_windoi_nv2_16"
+      ]
     }
   ]
 };
