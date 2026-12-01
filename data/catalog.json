@@ -19042,5 +19042,82 @@
       ],
       "checkedOn": "2026-11-28"
     }
+  },
+  {
+    "id": "cipherlab_8600_24",
+    "name": "欣技 CipherLab 8600 · 24×24",
+    "family": "欣技 CipherLab 8600",
+    "width": 24,
+    "height": 24,
+    "cellWidth": 24,
+    "cellHeight": 24,
+    "scripts": [
+      "简体"
+    ],
+    "styles": [
+      "等线点阵"
+    ],
+    "uses": [
+      "设备界面"
+    ],
+    "specimen": "assets/specimens/cipherlab_8600_24.png",
+    "specimenWidth": 648,
+    "specimenHeight": 50,
+    "specimenSha256": "c2c65069918d9a01cca821bea21b4bd76327795123e2e60d1b6f50fbb9a40fb8",
+    "text": "视野无限广，窗外有蓝天。",
+    "asciiText": "０１２３４５６７８９　ＡａＢｂ　ＧｇＭｍ　！？：＋－．",
+    "sampleKind": "standard",
+    "sampleLabel": "欣技8600手持数据采集器2014年原厂软件包内的原存24×24简体点阵；原生全角英数。",
+    "coverage": "全部6,763个非空GB2312汉字，7,445个GB2312 Unicode（含原空格、全角英数），733个未编码源槽。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "fullwidth-native",
+    "sourceUrl": "https://www.vvvsystem.cz/cipherlab/download.htm",
+    "sourceLabel": "CipherLab FORGE Batch 1.00.0036（2014）",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "公开只展示固定短样图和资料说明，不分发完整字库、安装包或转换BDF。",
+    "provenance": "2014-01-09 Font8600-SimplifiedChinese24.shx V1.00，原厂软件包静态解包；2015-07-15 V1.10 的GB2312字模区逐字节相同。",
+    "notes": "267/268份现有BDF按共同汉字裁外空白比较，最高1/4383=0.0228%；HP-UX Sung42未取得。12/16点高度重复HZK，20点与Windows 3.1明体高度重复，均不另收。",
+    "layoutNote": "原始S3记录校验通过；地址0x14800044开始，每字72B，24×24逐行LSB，GB2312从A1A1起按94列；整槽保留，原生全角英数随中文保留。 两行间2px；无外借字体。",
+    "nativeEvidence": {
+      "summary": "Font8600-SimplifiedChinese24.shx，1473360B，S3校验后8,178个原存槽，GB2312 6,763非空汉字。",
+      "sourceUrl": "https://www.vvvsystem.cz/cipherlab/download.htm",
+      "storageCell": [
+        24,
+        24
+      ],
+      "bitsPerPixel": 1,
+      "sourceBitmapSlots": 8178,
+      "mappedUnicode": 7445,
+      "gb2312Han": 6763,
+      "sourceSha256": "da43b2e56b52b4ff579eacd10ca7658ee36ee424c3e4761b7a3a3277e7596f62"
+    },
+    "priority": 0,
+    "sourceIndex": 306,
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "仅提供原始来源及方法，不分发完整字库。",
+      "links": [
+        {
+          "label": "2014年软件保存页",
+          "url": "https://www.vvvsystem.cz/cipherlab/download.htm",
+          "action": "source"
+        },
+        {
+          "label": "厂商新版软件下载页",
+          "url": "https://www.cipherlab.com/en/download-c2097/Utility-Driver.html",
+          "action": "source"
+        },
+        {
+          "label": "解析与核验说明",
+          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/cipherlab_8600_24.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-01"
+    }
   }
 ]

@@ -333,6 +333,12 @@ window.FONT_COLLECTION_HISTORY = {
         "rongta_rls1000_16",
         "rongta_rls1000_24"
       ]
+    },
+    {
+      "sourceManifest": "release-cipherlab.json",
+      "ids": [
+        "cipherlab_8600_24"
+      ]
     }
   ]
 };
