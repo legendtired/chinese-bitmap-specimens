@@ -9,8 +9,9 @@
 ## 地址
 
 - 网站：https://fonts.resmx.com/
-- 仓库：https://github.com/legendtired/chinese-bitmap-specimens
-- GitHub Pages：https://legendtired.github.io/chinese-bitmap-specimens/
+- 仓库：https://github.com/legendtired/cn-bitmap
+- 正式入口与 canonical：https://fonts.resmx.com/
+- 仓库曾使用 `chinese-bitmap-specimens`。旧 GitHub Pages 项目路径不保证随仓库重命名而重定向；以正式入口为准。
 
 ## 构建与检查
 
@@ -21,7 +22,7 @@ python3 scripts/workspace.py check
 
 生成器同步目录 JS、首页、`fonts/`、sitemap 和统计。每项有独立资料页；JavaScript增强筛选、收藏、对比和弹窗。
 
-资源使用相对路径。canonical、Open Graph 与 sitemap 使用生成器的 `BASE`；部署到其他域名时，在部署副本中同步地址。
+资源使用相对路径。canonical、Open Graph 与 sitemap 统一使用生成器的 `BASE`（正式入口），不因仓库改名或镜像浏览而改变。
 
 ## GitHub Pages 部署
 

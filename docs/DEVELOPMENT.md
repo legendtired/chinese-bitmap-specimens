@@ -13,6 +13,8 @@ python3 scripts/workspace.py research-status --id gnu_unifont_16
 
 `build` 从 `data/catalog.json` 同步目录 JS、首页、资料页、sitemap 与统计。`check` 运行静态和逻辑检查。界面修改另在浏览器核对桌面／手机、键盘、弹窗、收藏、对比及外链。
 
+仓库改名审计：`scripts/check_repository_rename.py` 先校验现行网址、字样、页面和路径范围，再按 `data/repository-rename-20261202.json` 的前后哈希和可逆文本差量重建迁名前的精确快照，运行全部原有历史测试，不改历史清单。后续收录需继续用明确的新增发布投影先还原到此改名节点，不能仅更新历史哈希绕过原校验。
+
 ## 编辑入口
 
 - `data/catalog.json`：目录单源。

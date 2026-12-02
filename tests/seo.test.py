@@ -2,7 +2,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import json,subprocess,xml.etree.ElementTree as ET
-r=Path(__file__).resolve().parents[1];rows=json.loads((r/'data/catalog.json').read_text());base='https://legendtired.github.io/chinese-bitmap-specimens/'
+r=Path(__file__).resolve().parents[1];rows=json.loads((r/'data/catalog.json').read_text());base='https://fonts.resmx.com/'
 class Doc(HTMLParser):
  def __init__(self,text):super().__init__();self.tags=[];self.title='';self.inTitle=False;self.feed(text)
  def handle_starttag(self,t,a):self.tags.append((t,dict(a)));self.inTitle=self.inTitle or t=='title'

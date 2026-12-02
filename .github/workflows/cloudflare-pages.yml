@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.ref == 'refs/heads/main' && github.repository == 'legendtired/chinese-bitmap-specimens'
+    if: github.ref == 'refs/heads/main' && (github.repository == 'legendtired/cn-bitmap' || github.repository == 'legendtired/chinese-bitmap-specimens')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

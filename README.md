@@ -2,7 +2,9 @@
 
 收集中文点阵字形，记录来源、尺寸与提取方法。
 
-**[在线浏览](https://fonts.resmx.com/)** · [GitHub Pages](https://legendtired.github.io/chinese-bitmap-specimens/) · [研究记录](docs/research-notes.md) · [提供线索](CONTRIBUTING.md)
+> 本仓库现名 `cn-bitmap`（原仓库名 `chinese-bitmap-specimens`）。
+
+**[在线浏览](https://fonts.resmx.com/)** · [GitHub 仓库](https://github.com/legendtired/cn-bitmap) · [研究记录](docs/research-notes.md) · [提供线索](CONTRIBUTING.md)
 
 ## 项目缘起
 

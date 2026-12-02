@@ -1,6 +1,6 @@
 # 贡献指南
 
-通过 [Issue](https://github.com/legendtired/chinese-bitmap-specimens/issues) 提供线索或勘误，通过 [PR](https://github.com/legendtired/chinese-bitmap-specimens/pulls) 提交修改。
+通过 [Issue](https://github.com/legendtired/cn-bitmap/issues) 提供线索或勘误，通过 [PR](https://github.com/legendtired/cn-bitmap/pulls) 提交修改。
 
 ## 提供线索
 

@@ -165,7 +165,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -287,7 +287,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -408,7 +408,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -707,7 +707,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -828,7 +828,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -949,7 +949,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -1070,7 +1070,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -1655,7 +1655,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "汉字子集导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk11us-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk11us-export.md",
           "action": "method"
         },
         {
@@ -1718,7 +1718,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk-export.md",
           "action": "method"
         },
         {
@@ -1781,7 +1781,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk-export.md",
           "action": "method"
         },
         {
@@ -1960,7 +1960,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk-export.md",
           "action": "method"
         },
         {
@@ -2023,7 +2023,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk-export.md",
           "action": "method"
         },
         {
@@ -2260,7 +2260,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk-export.md",
           "action": "method"
         },
         {
@@ -2323,7 +2323,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk-export.md",
           "action": "method"
         },
         {
@@ -2386,7 +2386,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk-export.md",
           "action": "method"
         },
         {
@@ -2449,7 +2449,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hzk-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hzk-export.md",
           "action": "method"
         },
         {
@@ -3053,7 +3053,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "源槽位导出方法与限制",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/source-slot-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/source-slot-export.md",
           "action": "method"
         },
         {
@@ -3406,7 +3406,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -3469,7 +3469,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -4113,7 +4113,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "源槽位导出方法与限制",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/source-slot-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/source-slot-export.md",
           "action": "method"
         },
         {
@@ -4176,7 +4176,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -4416,7 +4416,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -4653,7 +4653,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -4716,7 +4716,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -4779,7 +4779,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -4906,7 +4906,7 @@ window.FONT_CATALOG = [
       },
       {
         "name": "SimSun 5.03 · 12px版本资料（已另列）",
-        "sourceUrl": "https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v503_12.html",
+        "sourceUrl": "https://fonts.resmx.com/fonts/simsun_v503_12.html",
         "comparison": "这是独立版本资料页链接，不是把方正来源改名或替换。原方正样图和许可仍按本条目记录。"
       }
     ],
@@ -5092,7 +5092,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -5336,7 +5336,7 @@ window.FONT_CATALOG = [
       },
       {
         "name": "SimSun 5.03 · 14px版本资料（已另列）",
-        "sourceUrl": "https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v503_14.html",
+        "sourceUrl": "https://fonts.resmx.com/fonts/simsun_v503_14.html",
         "comparison": "这是独立版本资料页链接，不是把方正来源改名或替换。原方正样图和许可仍按本条目记录。"
       }
     ],
@@ -5405,7 +5405,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -5585,7 +5585,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "KBITX 导出步骤与校验",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/kbitx-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/kbitx-export.md",
           "action": "method"
         },
         {
@@ -5648,7 +5648,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -5711,7 +5711,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -5774,7 +5774,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -5954,7 +5954,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -6017,7 +6017,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -6080,7 +6080,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -6259,7 +6259,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -6375,7 +6375,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原生文本导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/tumbled-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/tumbled-export.md",
           "action": "method"
         },
         {
@@ -6491,7 +6491,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原生文本导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/tumbled-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/tumbled-export.md",
           "action": "method"
         },
         {
@@ -6554,7 +6554,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -6617,7 +6617,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -7322,7 +7322,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -7385,7 +7385,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -8099,7 +8099,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "KBITX 导出步骤与校验",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/kbitx-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/kbitx-export.md",
           "action": "method"
         },
         {
@@ -8162,7 +8162,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -8225,7 +8225,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -8288,7 +8288,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -8643,7 +8643,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -8706,7 +8706,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -8769,7 +8769,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -9457,7 +9457,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -9537,7 +9537,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -9617,7 +9617,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -9697,7 +9697,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -9777,7 +9777,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -9857,7 +9857,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -9937,7 +9937,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -10017,7 +10017,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -10097,7 +10097,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -10177,7 +10177,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -10263,7 +10263,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -10349,7 +10349,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -10441,7 +10441,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -10527,7 +10527,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -10599,7 +10599,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "PDB导出方法与版本核对",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/cjkos-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/cjkos-export.md",
           "action": "method"
         },
         {
@@ -10671,7 +10671,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "PDB导出方法与版本核对",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/cjkos-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/cjkos-export.md",
           "action": "method"
         },
         {
@@ -10743,7 +10743,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "PDB导出方法与版本核对",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/cjkos-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/cjkos-export.md",
           "action": "method"
         },
         {
@@ -10815,7 +10815,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "PDB导出方法与版本核对",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/cjkos-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/cjkos-export.md",
           "action": "method"
         },
         {
@@ -10880,7 +10880,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原BDF获取与Unicode重编码",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/elisa-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/elisa-export.md",
           "action": "method"
         },
         {
@@ -11012,7 +11012,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "菜单字模导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/flippercn-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/flippercn-export.md",
           "action": "method"
         },
         {
@@ -11281,7 +11281,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "CNS40原编码导出方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -11787,7 +11787,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "点阵导出方法与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/bitmap-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/bitmap-export.md",
           "action": "method"
         },
         {
@@ -12190,7 +12190,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12255,7 +12255,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12320,7 +12320,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12385,7 +12385,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12450,7 +12450,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12515,7 +12515,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12580,7 +12580,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12645,7 +12645,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12710,7 +12710,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12775,7 +12775,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "DEC原编码导出方法与命令",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/dec-cns-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/dec-cns-export.md",
           "action": "method"
         },
         {
@@ -12919,7 +12919,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "联系仓库作者",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/issues",
+          "url": "https://github.com/legendtired/cn-bitmap/issues",
           "action": "contact"
         }
       ],
@@ -12996,7 +12996,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "联系仓库作者",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/issues",
+          "url": "https://github.com/legendtired/cn-bitmap/issues",
           "action": "contact"
         }
       ],
@@ -13053,7 +13053,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "提取说明与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/nc1020.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/nc1020.md",
           "action": "method"
         },
         {
@@ -13121,7 +13121,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "提取步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/casio-exword.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/casio-exword.md",
           "action": "method"
         }
       ],
@@ -13184,7 +13184,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "提取步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/casio-exword.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/casio-exword.md",
           "action": "method"
         }
       ],
@@ -13249,7 +13249,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/panasonic-fs-uv1.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/panasonic-fs-uv1.md",
           "action": "method"
         },
         {
@@ -13313,7 +13313,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "四套导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/stone-ms2401h.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/stone-ms2401h.md",
           "action": "method"
         },
         {
@@ -13382,7 +13382,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "四套导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/stone-ms2401h.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/stone-ms2401h.md",
           "action": "method"
         },
         {
@@ -13451,7 +13451,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "四套导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/stone-ms2401h.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/stone-ms2401h.md",
           "action": "method"
         },
         {
@@ -13520,7 +13520,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "四套导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/stone-ms2401h.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/stone-ms2401h.md",
           "action": "method"
         },
         {
@@ -13589,7 +13589,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "获取与导出步骤",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/sharp-x68000.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/sharp-x68000.md",
           "action": "method"
         },
         {
@@ -13663,7 +13663,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/ibm-pcdos.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/ibm-pcdos.md",
           "action": "method"
         },
         {
@@ -13727,7 +13727,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/ibm-pcdos.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/ibm-pcdos.md",
           "action": "method"
         },
         {
@@ -13791,7 +13791,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "导出步骤与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/ibm-pcdos.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/ibm-pcdos.md",
           "action": "method"
         },
         {
@@ -13854,7 +13854,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "提取说明与脚本",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/nokia-dct3.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/nokia-dct3.md",
           "action": "method"
         },
         {
@@ -13920,7 +13920,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "获取与导出步骤",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/fmtowns-f20.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/fmtowns-f20.md",
           "action": "method"
         },
         {
@@ -14006,7 +14006,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原盘定位、校验与导出步骤",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/solaris-gbk.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/solaris-gbk.md",
           "action": "method"
         },
         {
@@ -14082,7 +14082,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原盘定位、校验与导出步骤",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/solaris-gbk.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/solaris-gbk.md",
           "action": "method"
         },
         {
@@ -14092,7 +14092,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "P908变体来源、差异与离线研究方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/phone-gdr.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/phone-gdr.md",
           "action": "reference"
         }
       ],
@@ -14175,7 +14175,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原盘定位、校验与导出步骤",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/solaris-gbk.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/solaris-gbk.md",
           "action": "method"
         },
         {
@@ -14251,7 +14251,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原盘定位、校验与导出步骤",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/solaris-gbk.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/solaris-gbk.md",
           "action": "method"
         },
         {
@@ -14327,7 +14327,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原盘定位、校验与导出步骤",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/solaris-gbk.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/solaris-gbk.md",
           "action": "method"
         },
         {
@@ -14475,7 +14475,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "中文与 Arial 搭配导出",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/psion618c-arial.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/psion618c-arial.md",
           "action": "method"
         },
         {
@@ -14550,7 +14550,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "中文与 Arial 搭配导出",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/psion618c-arial.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/psion618c-arial.md",
           "action": "method"
         },
         {
@@ -14646,12 +14646,12 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "Palm系统西文配套与合并导出",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/palm-system-latin.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/palm-system-latin.md",
           "action": "method"
         },
         {
           "label": "PDB导出方法与版本核对",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/cjkos-export.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/cjkos-export.md",
           "action": "method"
         },
         {
@@ -14749,7 +14749,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、校验及离线导出",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/mstar-18.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mstar-18.md",
           "action": "method"
         },
         {
@@ -14833,7 +14833,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、解码、去重与固定预览重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/san5-dos.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/san5-dos.md",
           "action": "method"
         },
         {
@@ -14900,7 +14900,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原盘验证与提取方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/windows32-cwin30.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/windows32-cwin30.md",
           "action": "method"
         },
         {
@@ -14968,7 +14968,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原盘验证与提取方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/windows32-cwin30.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/windows32-cwin30.md",
           "action": "method"
         },
         {
@@ -15044,7 +15044,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原始资料、校验与导出步骤",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/ps2-china.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/ps2-china.md",
           "action": "method"
         },
         {
@@ -15215,7 +15215,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原始资料、校验与提取边界",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/sunplus-sphe8202l.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/sunplus-sphe8202l.md",
           "action": "method"
         },
         {
@@ -15390,7 +15390,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "原始资料、校验与提取边界",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/sunplus-sphe8202l.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/sunplus-sphe8202l.md",
           "action": "method"
         },
         {
@@ -15475,7 +15475,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "源校验、原生映射与本地提取方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/samsung-r208.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/samsung-r208.md",
           "action": "method"
         },
         {
@@ -15546,7 +15546,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、编码边界与重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hpux-sung.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hpux-sung.md",
           "action": "method"
         }
       ],
@@ -15612,7 +15612,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、编码边界与重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hpux-sung.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hpux-sung.md",
           "action": "method"
         }
       ],
@@ -15678,7 +15678,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、编码边界与重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hpux-sung.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hpux-sung.md",
           "action": "method"
         }
       ],
@@ -15845,7 +15845,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、编码边界与重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hpux-song.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hpux-song.md",
           "action": "method"
         }
       ],
@@ -15925,7 +15925,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、编码边界与重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/aix-isas-cns.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/aix-isas-cns.md",
           "action": "method"
         }
       ],
@@ -15998,7 +15998,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、校验与固定样图重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/phone-gdr.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/phone-gdr.md",
           "action": "method"
         },
         {
@@ -16076,7 +16076,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、校验与固定样图重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/phone-gdr.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/phone-gdr.md",
           "action": "method"
         },
         {
@@ -16154,7 +16154,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、校验与固定样图重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/phone-gdr.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/phone-gdr.md",
           "action": "method"
         },
         {
@@ -16233,7 +16233,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、校验与固定样图重绘方法",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/p802.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/p802.md",
           "action": "method"
         },
         {
@@ -16306,7 +16306,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、边界与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/alcatel-ot715.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/alcatel-ot715.md",
           "action": "method"
         },
         {
@@ -16480,7 +16480,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、边界与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/ms-ming14.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/ms-ming14.md",
           "action": "method"
         },
         {
@@ -16659,7 +16659,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、映射边界与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/psp-bwfont.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/psp-bwfont.md",
           "action": "method"
         },
         {
@@ -16749,7 +16749,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、覆盖边界与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/mrobe-mr100.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mrobe-mr100.md",
           "action": "method"
         },
         {
@@ -16833,7 +16833,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、覆盖边界与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/samsung-ypt6.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/samsung-ypt6.md",
           "action": "method"
         },
         {
@@ -16954,7 +16954,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、外补Arial及固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/sc-song13.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/sc-song13.md",
           "action": "method"
         },
         {
@@ -17087,7 +17087,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、外补Arial13与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/ms-song14.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/ms-song14.md",
           "action": "method"
         },
         {
@@ -17175,7 +17175,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、覆盖与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/siemens-xelibri14.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/siemens-xelibri14.md",
           "action": "method"
         },
         {
@@ -17268,7 +17268,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、覆盖与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/hitech-adp3-24.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/hitech-adp3-24.md",
           "action": "method"
         },
         {
@@ -17350,7 +17350,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、覆盖与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/windows31-mingli20.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/windows31-mingli20.md",
           "action": "method"
         },
         {
@@ -17427,7 +17427,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、复用关系与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/deadf-game-16.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/deadf-game-16.md",
           "action": "method"
         },
         {
@@ -17630,7 +17630,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、相似关系与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/richwin-42-song16.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/richwin-42-song16.md",
           "action": "method"
         },
         {
@@ -17730,7 +17730,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、覆盖边界与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/asiasurf-tm16.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/asiasurf-tm16.md",
           "action": "method"
         },
         {
@@ -17802,7 +17802,7 @@ window.FONT_CATALOG = [
     "relatedSources": [
       {
         "name": "SimSun 5.03（Windows 7） · 12×12",
-        "sourceUrl": "https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v503_12.html",
+        "sourceUrl": "https://fonts.resmx.com/fonts/simsun_v503_12.html",
         "comparison": "3.03与5.03是同一SimSun中易宋体家族的不同版本，按版本并列，不称两个独立原创家族。两档各有21,741个共同Unicode：12px原点／基线对齐像素不同21,682个、紧裁平移对齐后形状不同21,658个；14px分别为21,693与21,662个，共同字进全部相同。差别不只是基线，5.03不是3.03的像素等价替代。数字仅适用本页明确SHA的两个样本。"
       }
     ],
@@ -17814,7 +17814,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "版本关系、覆盖与核验范围",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/simsun-versions.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/simsun-versions.md",
           "action": "source"
         },
         {
@@ -17890,7 +17890,7 @@ window.FONT_CATALOG = [
     "relatedSources": [
       {
         "name": "SimSun 5.03（Windows 7） · 14×14",
-        "sourceUrl": "https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v503_14.html",
+        "sourceUrl": "https://fonts.resmx.com/fonts/simsun_v503_14.html",
         "comparison": "3.03与5.03是同一SimSun中易宋体家族的不同版本，按版本并列，不称两个独立原创家族。两档各有21,741个共同Unicode：12px原点／基线对齐像素不同21,682个、紧裁平移对齐后形状不同21,658个；14px分别为21,693与21,662个，共同字进全部相同。差别不只是基线，5.03不是3.03的像素等价替代。数字仅适用本页明确SHA的两个样本。"
       }
     ],
@@ -17902,7 +17902,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "版本关系、覆盖与核验范围",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/simsun-versions.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/simsun-versions.md",
           "action": "source"
         },
         {
@@ -17978,7 +17978,7 @@ window.FONT_CATALOG = [
     "relatedSources": [
       {
         "name": "SimSun 3.03（Windows XP） · 12×12",
-        "sourceUrl": "https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v303_12.html",
+        "sourceUrl": "https://fonts.resmx.com/fonts/simsun_v303_12.html",
         "comparison": "3.03与5.03是同一SimSun中易宋体家族的不同版本，按版本并列，不称两个独立原创家族。两档各有21,741个共同Unicode：12px原点／基线对齐像素不同21,682个、紧裁平移对齐后形状不同21,658个；14px分别为21,693与21,662个，共同字进全部相同。差别不只是基线，5.03不是3.03的像素等价替代。数字仅适用本页明确SHA的两个样本。"
       }
     ],
@@ -17990,7 +17990,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "版本关系、覆盖与核验范围",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/simsun-versions.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/simsun-versions.md",
           "action": "source"
         },
         {
@@ -18066,7 +18066,7 @@ window.FONT_CATALOG = [
     "relatedSources": [
       {
         "name": "SimSun 3.03（Windows XP） · 14×14",
-        "sourceUrl": "https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v303_14.html",
+        "sourceUrl": "https://fonts.resmx.com/fonts/simsun_v303_14.html",
         "comparison": "3.03与5.03是同一SimSun中易宋体家族的不同版本，按版本并列，不称两个独立原创家族。两档各有21,741个共同Unicode：12px原点／基线对齐像素不同21,682个、紧裁平移对齐后形状不同21,658个；14px分别为21,693与21,662个，共同字进全部相同。差别不只是基线，5.03不是3.03的像素等价替代。数字仅适用本页明确SHA的两个样本。"
       }
     ],
@@ -18078,7 +18078,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "版本关系、覆盖与核验范围",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/simsun-versions.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/simsun-versions.md",
           "action": "source"
         },
         {
@@ -18169,7 +18169,7 @@ window.FONT_CATALOG = [
       "links": [
         {
           "label": "来源、映射、查重范围与固定预览重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/emperor-dos.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/emperor-dos.md",
           "action": "method"
         },
         {
@@ -18255,7 +18255,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "覆盖、来源与比较边界",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/motorola-advisor.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/motorola-advisor.md",
           "action": "method"
         }
       ],
@@ -18333,7 +18333,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "来源、覆盖与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/wonder-ent702ve.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/wonder-ent702ve.md",
           "action": "method"
         }
       ],
@@ -18412,7 +18412,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "来源、查重与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/zhenhan-v300.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/zhenhan-v300.md",
           "action": "method"
         }
       ],
@@ -18490,7 +18490,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "来源、查重与固定样图重绘",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/zhenhan-v300.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/zhenhan-v300.md",
           "action": "method"
         }
       ],
@@ -18561,7 +18561,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "来源与覆盖说明",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/palm-cjkos-gbk24.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/palm-cjkos-gbk24.md",
           "action": "method"
         }
       ],
@@ -18650,7 +18650,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "样图与覆盖边界",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/h01-b-jce.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/h01-b-jce.md",
           "action": "method"
         }
       ],
@@ -18729,7 +18729,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "字库来源及验证",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/panasonic_gtwin_mdsch_16.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/panasonic_gtwin_mdsch_16.md",
           "action": "method"
         }
       ],
@@ -18802,7 +18802,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "点阵解析与核验说明",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/jqk_release_j_16x15.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/jqk_release_j_16x15.md",
           "action": "method"
         }
       ],
@@ -18882,7 +18882,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "点阵解析与核验说明",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/cxdos_50_cclib_16.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/cxdos_50_cclib_16.md",
           "action": "method"
         }
       ],
@@ -18959,7 +18959,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "解析与核验说明",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/rongta_rls1000_16.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/rongta_rls1000_16.md",
           "action": "method"
         }
       ],
@@ -19036,7 +19036,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "解析与核验说明",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/rongta_rls1000_24.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/rongta_rls1000_24.md",
           "action": "method"
         }
       ],
@@ -19113,7 +19113,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "解析与核验说明",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/cipherlab_8600_24.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/cipherlab_8600_24.md",
           "action": "method"
         }
       ],
@@ -19185,7 +19185,7 @@ window.FONT_CATALOG = [
         },
         {
           "label": "解析与核验说明",
-          "url": "https://github.com/legendtired/chinese-bitmap-specimens/blob/main/docs/idec_windoi_nv2_16.md",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/idec_windoi_nv2_16.md",
           "action": "method"
         }
       ],

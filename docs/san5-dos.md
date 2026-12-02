@@ -50,7 +50,7 @@
 
 旧缓存中的 `taipei16.bdf` 实际署名 UnionWay，不是 GNU 的 ETen；以内部 FONT／FOUNDRY和上述哈希区分。结果支持另行收录，不表示已证明原创作者或与所有历史字库无亲缘。
 
-另对[本站提交 1d003b3](https://github.com/legendtired/chinese-bitmap-specimens/commit/1d003b3e46b20219b31207ab64883737aac94b9e)的222条目做固定预览检查：221项原生预览第一行墨迹均不相同，1项参考资料图排除；各本地PNG的SHA与该提交目录匹配。这里只是样图比较，不能当作221套完整字库的全量去重。
+另对[本站提交 1d003b3](https://github.com/legendtired/cn-bitmap/commit/1d003b3e46b20219b31207ab64883737aac94b9e)的222条目做固定预览检查：221项原生预览第一行墨迹均不相同，1项参考资料图排除；各本地PNG的SHA与该提交目录匹配。这里只是样图比较，不能当作221套完整字库的全量去重。
 
 ## 固定预览重绘
 

@@ -15,21 +15,21 @@
 
 ### SimSun 3.03 · Windows XP
 
-- [12px资料页](https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v303_12.html)
+- [12px资料页](https://fonts.resmx.com/fonts/simsun_v303_12.html)
 
 ![3.03 12px，4倍](../assets/specimens/simsun_v303_12_4x.png)
 
-- [14px资料页](https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v303_14.html)
+- [14px资料页](https://fonts.resmx.com/fonts/simsun_v303_14.html)
 
 ![3.03 14px，4倍](../assets/specimens/simsun_v303_14_4x.png)
 
 ### SimSun 5.03 · Windows 7
 
-- [12px资料页](https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v503_12.html)
+- [12px资料页](https://fonts.resmx.com/fonts/simsun_v503_12.html)
 
 ![5.03 12px，4倍](../assets/specimens/simsun_v503_12_4x.png)
 
-- [14px资料页](https://legendtired.github.io/chinese-bitmap-specimens/fonts/simsun_v503_14.html)
+- [14px资料页](https://fonts.resmx.com/fonts/simsun_v503_14.html)
 
 ![5.03 14px，4倍](../assets/specimens/simsun_v503_14_4x.png)
 

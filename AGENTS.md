@@ -53,7 +53,7 @@
 
 ## 公开边界
 
-未经明确要求，不创建远端仓库、不推送、不发布 Pages、不修改账号或权限。仓库：https://github.com/legendtired/chinese-bitmap-specimens；Pages：https://legendtired.github.io/chinese-bitmap-specimens/。
+未经明确要求，不创建远端仓库、不推送、不发布 Pages、不修改账号或权限。仓库：https://github.com/legendtired/cn-bitmap；公开网站：https://fonts.resmx.com/。
 
 local-research/ 包含仅本地使用的第三方研究输入，始终保持 ignored。注意：.gitignore 不能阻止网页手动上传，也不能使已被Git跟踪的文件自动消失。发布和CI必须使用经过核查的干净文件集合，绝不能上传完整本地工作区ZIP。提交前检查 git ls-files 与 git status；有原始字库混入时停止并说明，不擅自清理用户历史。
 

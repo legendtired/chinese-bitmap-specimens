@@ -5,7 +5,7 @@ import hashlib,json,re,html,subprocess,sys
 from html.parser import HTMLParser
 from urllib.parse import quote,urlsplit
 ROOT=Path(__file__).resolve().parents[1]
-BASE='https://legendtired.github.io/chinese-bitmap-specimens/'
+BASE='https://fonts.resmx.com/'
 E=lambda v:html.escape(str(v),quote=True)
 REFERENCE_WARNING='资料图不代表原生字号，不能按像素尺寸比较'
 REFERENCE_COVERAGE='资料图不作逐字覆盖验证'
