@@ -99,7 +99,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "a9ab9a9614d6bc46b9b282cba772af2439e717eaa60be614363ce62d6c76c1c8",
-    "priority": 0,
+    "priority": 10,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -467,7 +467,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "9176d019f64bce10a903a33c15b8b1e39953a57e3129adc1b83f4395cb199afd",
-    "priority": 0,
+    "priority": 6,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -641,7 +641,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "df73e225b2fbef7953b753fda0a736828032344419846592a9960a52e37b72d5",
-    "priority": 0,
+    "priority": 5,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -820,7 +820,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "b0df78059745f78cbdd3a6a2c33059a8a688950b6cf51f92e8e6cdd198c39913",
-    "priority": 60,
+    "priority": 3,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -1125,7 +1125,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "b980be7c5962c0343ba1d0e9f9e056c68e72bef0e92edacdd7e486c06a94846c",
-    "priority": 0,
+    "priority": 1,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -1183,7 +1183,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "5ec621c4daa88469d3c08dead8cc777e89134315b33ea50ba4a2ffb487d3def4",
-    "priority": 50,
+    "priority": 17,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -1357,7 +1357,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "69b93e727609621c7c141355020fb1e5a472a9025354846eb0caad43f566726a",
-    "priority": 0,
+    "priority": 13,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -1710,7 +1710,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "93836fdd7fe0c9923bca0d2b706507e87542465dce26f90c8b6e8eb99effd38e",
-    "priority": 0,
+    "priority": 7,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -1952,7 +1952,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "a7b509d5b621c7b9f73b2e53da8e7c374c4c7726f1079f49048e641a6cc10944",
-    "priority": 0,
+    "priority": 16,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -2136,7 +2136,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "f6a09c8911fc05c06b277bb26dd2bd9fd0fb4ce9114d718f25fa166e3566f979",
-    "priority": 40,
+    "priority": 8,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -4105,7 +4105,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "7a657eb91d6f7d765d54abdfc3a61e647eda486f5b62a4e549155e5fd8b62628",
-    "priority": 20,
+    "priority": 0,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -4708,7 +4708,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "2014cdb59f344997108eb23344d6d04f3085b3f515bcaa02e46b92cc9050d073",
-    "priority": 80,
+    "priority": 19,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -5084,7 +5084,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "09df5f0332553f23906298bf5b9bc4f0e9cb619a284f8ff08a6bce80a44955af",
-    "priority": 70,
+    "priority": 11,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -7733,7 +7733,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "01c86391a52c2d44d4c6a9ae2fd5f5aafb2e6944ef9a084c9502bb227c1aa196",
-    "priority": 30,
+    "priority": 0,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -11526,7 +11526,7 @@ window.FONT_CATALOG = [
     "missing": [],
     "hanMissing": [],
     "asciiMissing": [],
-    "priority": 10,
+    "priority": 0,
     "sourceIndex": 201,
     "specimen": "assets/specimens/hanyi-pixel13.png",
     "specimenWidth": 217,
@@ -11622,7 +11622,7 @@ window.FONT_CATALOG = [
     "missing": [],
     "hanMissing": [],
     "asciiMissing": [],
-    "priority": 9,
+    "priority": 15,
     "sourceIndex": 202,
     "specimen": "assets/specimens/hanyi-pixel-xingkai15.png",
     "specimenWidth": 224,
@@ -12878,7 +12878,7 @@ window.FONT_CATALOG = [
     "missing": [],
     "hanMissing": [],
     "asciiMissing": [],
-    "priority": 8,
+    "priority": 0,
     "sourceIndex": 223,
     "specimen": "assets/specimens/psa_c_screen_12.png",
     "specimenWidth": 190,
@@ -13045,7 +13045,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "000dfaff29b91fb97fed6474289271c35aed57242810610bcc12aa6d50885b46",
-    "priority": 7,
+    "priority": 9,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -13108,7 +13108,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "8136959a59327bcb1ab3fa11ac4907ee505a7d43618e217f24fe3b219b243c41",
-    "priority": 6,
+    "priority": 0,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -13846,7 +13846,7 @@ window.FONT_CATALOG = [
     "inkWidth": null,
     "inkHeight": null,
     "specimenSha256": "f67a5175b5b253593b096f663b3e1b6980d3595d204ff5d0300da9a7369f88e8",
-    "priority": 5,
+    "priority": 18,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -14405,7 +14405,7 @@ window.FONT_CATALOG = [
       "metricsStatus": "export-convention-not-verified-device-metrics",
       "physicalDumpVerified": false
     },
-    "priority": 4,
+    "priority": 2,
     "acquisitionGuide": {
       "title": "获取方式",
       "steps": [],
@@ -15465,7 +15465,7 @@ window.FONT_CATALOG = [
       "runtimeBaseline": null,
       "embeddedFirmwareDate": "2002-09-06"
     },
-    "priority": 3,
+    "priority": 4,
     "sourceIndex": 266,
     "acquisitionGuide": {
       "title": "获取方式",
@@ -16296,7 +16296,7 @@ window.FONT_CATALOG = [
       "big5ExpectedHan": 13061,
       "printableAscii": 95
     },
-    "priority": 2,
+    "priority": 0,
     "sourceIndex": 277,
     "acquisitionGuide": {
       "title": "获取方式",
@@ -16649,7 +16649,7 @@ window.FONT_CATALOG = [
       "mappingSourceUrl": "https://github.com/pspdev/libintraFont/blob/d461ba98e61e6f8f381c450c4774fb3e34d8600a/src/intraFont.c",
       "mappingSourceSha256": "3f8692c9c9e63ddb475cb7d0288c73354ca02a25d542bf421f3b9759a0f4a5b2"
     },
-    "priority": 0,
+    "priority": 12,
     "sourceIndex": 279,
     "acquisitionGuide": {
       "title": "获取方式",
@@ -17797,7 +17797,7 @@ window.FONT_CATALOG = [
       "differentTightShapes": 21658,
       "differentAdvanceCount": 0
     },
-    "priority": 1,
+    "priority": 14,
     "sourceIndex": 290,
     "relatedSources": [
       {
@@ -17885,7 +17885,7 @@ window.FONT_CATALOG = [
       "differentTightShapes": 21662,
       "differentAdvanceCount": 0
     },
-    "priority": 1,
+    "priority": 0,
     "sourceIndex": 291,
     "relatedSources": [
       {
@@ -17973,7 +17973,7 @@ window.FONT_CATALOG = [
       "differentTightShapes": 21658,
       "differentAdvanceCount": 0
     },
-    "priority": 90,
+    "priority": 20,
     "sourceIndex": 292,
     "relatedSources": [
       {
@@ -18061,7 +18061,7 @@ window.FONT_CATALOG = [
       "differentTightShapes": 21662,
       "differentAdvanceCount": 0
     },
-    "priority": 1,
+    "priority": 0,
     "sourceIndex": 293,
     "relatedSources": [
       {

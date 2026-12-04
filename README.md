@@ -68,7 +68,7 @@
 
 - [皇帝（DOS）16×15](docs/emperor-dos.md)：2,832个非空汉字、部分Big5映射；仅固定短样图和无字模重绘方法，不含完整ASCII。
 
-- [SimSun 3.03（Windows XP）与5.03（Windows 7）的12／14px版本](docs/simsun-versions.md)：两版12／14px均推荐；系统名为微软官方版本对应，不代表保存件已作原盘认证。同一中易宋体家族，并列资料与短样图；不是两个独立原创家族，原方正条目保留。
+- [SimSun 3.03（Windows XP）与5.03（Windows 7）的12／14px版本](docs/simsun-versions.md)：两版12px列为首页推荐，14px保留普通条目；系统名为微软官方版本对应，不代表保存件已作原盘认证。同一中易宋体家族，并列资料与短样图；不是两个独立原创家族，原方正条目保留。
 
 - [Windows 3.1 MINGLI20 · 20×20](docs/windows31-mingli20.md)：仅固定字样与无字模重绘方法，来源与覆盖限制见说明。
 - [新世纪兴亡史 DEADF · 16×16](docs/deadf-game-16.md)：仅固定字样与无字模重绘方法，来源与覆盖限制见说明。
@@ -128,7 +128,7 @@
 - [Panasonic FS-UV1 / FS-A1F 16点](docs/panasonic-fs-uv1.md)：校验ROM后导出Unicode BDF。
 
 - [文曲星 NC1020 12点](docs/nc1020.md)：下载来源镜像，用脚本提取为 BDF。
-- [Casio Ex-word 12／24点](docs/casio-exword.md)：下载 CJF，用脚本转换为 BDF。12点列为推荐。
+- [Casio Ex-word 12／24点](docs/casio-exword.md)：下载 CJF，用脚本转换为 BDF。12／24点均保留。
 - 其他条目的获取入口见网站详情。
 
 本站提供固定字样和提取工具。字体使用与再分发按原来源许可执行。
