@@ -19191,5 +19191,302 @@ window.FONT_CATALOG = [
       ],
       "checkedOn": "2026-12-01"
     }
+  },
+  {
+    "id": "mitsubishi_got1000_unicode_gothic_12",
+    "name": "三菱 GOT1000 · 12×12 黑体",
+    "family": "三菱 GOT1000",
+    "width": 12,
+    "height": 12,
+    "cellWidth": 12,
+    "cellHeight": 12,
+    "scripts": [
+      "简体",
+      "繁体"
+    ],
+    "styles": [
+      "黑体"
+    ],
+    "uses": [
+      "设备界面"
+    ],
+    "specimen": "assets/specimens/mitsubishi_got1000_unicode_gothic_12.png",
+    "specimenWidth": 162,
+    "specimenHeight": 40,
+    "specimenSha256": "38c84df8e3c006b0e8c918ee2957222f3c010fd6a5b77ff4bbc4dffcdbcc5550",
+    "text": "视野无限广，窗外有蓝天。\n視野無限廣，窗外有藍天。",
+    "asciiText": "0123456789 AaBb GgMm !?:+-.",
+    "sampleKind": "standard",
+    "sampleLabel": "GOT1000 Unicode Standard 原存 12×12 汉字、6×12 半角英数；日本地区字形。",
+    "coverage": "有效 Unicode 36,758 码位（36,721 非空、37 原生空白），完整 20,902 非空基本区汉字（含 GB2312 全部汉字）、95 个原机半角 ASCII；另 28,777 个共享占位不计有效字形。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "native",
+    "sourceUrl": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+    "sourceLabel": "三菱电机 GOT1000 原厂系统软件归档",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "仅展示固定短样图、原厂资料及重绘方法；不公开完整字体、固件、原始字模或转换 BDF。",
+    "provenance": "原厂 2006-10-23 GOT1000 Ver2 系统包的 GT11QVGA/FONT G1F12SLG.FON，在 2009 保存包 gt11 同名成员 gzip 解压后的 RAW 字节一致。手册区分 Unicode 2.1 Standard（12/16 点位图）、HQ、TrueType、Stroke、Windows 字体。GT11 为日本地区标准字形，不能据厂商国别认定独立字体设计者、设计年代或专为中国设计。",
+    "notes": "G1F12STG 与 G1F12SLG 在 20,902 个汉字逐字同形，合为一项（不主张所有非汉字符号同形）。Oct27 可得旧 BDF 库按共同汉字裁边比较最高 64/6356=1.0069%（東雲 Gothic 12）；另核 27 份后期或研究 BDF，未见更高重合；非现行全部270项字库完整比较。保留旧 D025 对 GBM/BGG 银行的排除结论，不与这里的 SLG/SLM 混淆。原机点阵设计来源未证实。",
+    "layoutNote": "每行保留 12 点有效字框；中文全宽、英数 6 点半宽均为同银行原像素。原始 glyph 16 行 MSB，12 点保留前12行与高12/6位，16 点全16行与高16/8位。固定样图三行、间距2px，不借字、不缩放。",
+    "nativeEvidence": {
+      "summary": "G1F12SLG.FON 解压 1,442,464 B，Unicode 65536 项索引，保留 36,758 有效码位（37 原空白）并排除共享占位，全部 20,902 基本区汉字非空，95 ASCII。",
+      "sourceUrl": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+      "storageCell": [
+        16,
+        16
+      ],
+      "effectiveCell": [
+        12,
+        12
+      ],
+      "asciiStorageCell": [
+        8,
+        16
+      ],
+      "asciiEffectiveCell": [
+        6,
+        12
+      ],
+      "bitsPerPixel": 1,
+      "mappedUnicode": 36758,
+      "nonblankGlyphs": 36721,
+      "blankGlyphs": 37,
+      "basicHan": 20902,
+      "gb2312Han": 6763,
+      "nativeAscii": 95,
+      "sharedPlaceholderExcluded": 28777,
+      "sourceSha256": "d386e6d09b20a6678e955443d94689ad2e7ac6390664eb26275f6ffca00fda84"
+    },
+    "priority": 0,
+    "sourceIndex": 308,
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "原厂资料页可查来源。用自行取得且解压字模校验匹配的系统包重绘固定样图；不发布原字体或安装介质。",
+      "links": [
+        {
+          "label": "原厂系统软件归档",
+          "url": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+          "action": "source"
+        },
+        {
+          "label": "原厂手册：Unicode 标准点阵",
+          "url": "https://dl.mitsubishielectric.com/dl/fa/document/manual/got/sh080530eng/sh080530engr.pdf#page=67",
+          "action": "reference"
+        },
+        {
+          "label": "原厂产品目录",
+          "url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/got/l08087eng/l08087engd.pdf#page=77",
+          "action": "reference"
+        },
+        {
+          "label": "原生字样与重绘说明",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mitsubishi-got1000-unicode.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-04"
+    }
+  },
+  {
+    "id": "mitsubishi_got1000_unicode_gothic_16",
+    "name": "三菱 GOT1000 · 16×16 黑体",
+    "family": "三菱 GOT1000",
+    "width": 16,
+    "height": 16,
+    "cellWidth": 16,
+    "cellHeight": 16,
+    "scripts": [
+      "简体",
+      "繁体"
+    ],
+    "styles": [
+      "黑体"
+    ],
+    "uses": [
+      "设备界面"
+    ],
+    "specimen": "assets/specimens/mitsubishi_got1000_unicode_gothic_16.png",
+    "specimenWidth": 216,
+    "specimenHeight": 52,
+    "specimenSha256": "8ae7a5179d8429eadceaa65dbf12b32d561e7f14b639f17b398d9ed3d786b4a7",
+    "text": "视野无限广，窗外有蓝天。\n視野無限廣，窗外有藍天。",
+    "asciiText": "0123456789 AaBb GgMm !?:+-.",
+    "sampleKind": "standard",
+    "sampleLabel": "GOT1000 Unicode Standard 原存 16×16 汉字、8×16 半角英数；日本地区字形。",
+    "coverage": "有效 Unicode 36,758 码位（36,721 非空、37 原生空白），完整 20,902 非空基本区汉字（含 GB2312 全部汉字）、95 个原机半角 ASCII；另 28,777 个共享占位不计有效字形。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "native",
+    "sourceUrl": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+    "sourceLabel": "三菱电机 GOT1000 原厂系统软件归档",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "仅展示固定短样图、原厂资料及重绘方法；不公开完整字体、固件、原始字模或转换 BDF。",
+    "provenance": "原厂 2006-10-23 GOT1000 Ver2 系统包的 GT11QVGA/FONT G1F16SLG.FON，在 2009 保存包 gt11 同名成员 gzip 解压后的 RAW 字节一致。手册区分 Unicode 2.1 Standard（12/16 点位图）、HQ、TrueType、Stroke、Windows 字体。GT11 为日本地区标准字形，不能据厂商国别认定独立字体设计者、设计年代或专为中国设计。",
+    "notes": "G1F16STG 与 G1F16SLG 在 20,902 个汉字逐字同形，合为一项（不主张所有非汉字符号同形）。Oct27 可得旧 BDF 库按共同汉字裁边比较最高 34/8157=0.4168%（tumbled24）；另核 27 份后期或研究 BDF，未见更高重合；非现行全部270项字库完整比较。保留旧 D025 对 GBM/BGG 银行的排除结论，不与这里的 SLG/SLM 混淆。原机点阵设计来源未证实。",
+    "layoutNote": "每行保留 16 点有效字框；中文全宽、英数 8 点半宽均为同银行原像素。原始 glyph 16 行 MSB，12 点保留前12行与高12/6位，16 点全16行与高16/8位。固定样图三行、间距2px，不借字、不缩放。",
+    "nativeEvidence": {
+      "summary": "G1F16SLG.FON 解压 1,442,464 B，Unicode 65536 项索引，保留 36,758 有效码位（37 原空白）并排除共享占位，全部 20,902 基本区汉字非空，95 ASCII。",
+      "sourceUrl": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+      "storageCell": [
+        16,
+        16
+      ],
+      "effectiveCell": [
+        16,
+        16
+      ],
+      "asciiStorageCell": [
+        8,
+        16
+      ],
+      "asciiEffectiveCell": [
+        8,
+        16
+      ],
+      "bitsPerPixel": 1,
+      "mappedUnicode": 36758,
+      "nonblankGlyphs": 36721,
+      "blankGlyphs": 37,
+      "basicHan": 20902,
+      "gb2312Han": 6763,
+      "nativeAscii": 95,
+      "sharedPlaceholderExcluded": 28777,
+      "sourceSha256": "3857bb8523506e4e1e6dbcd97def0c60fbc7fcb155265bed76a27a6ac969cb1f"
+    },
+    "priority": 0,
+    "sourceIndex": 309,
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "原厂资料页可查来源。用自行取得且解压字模校验匹配的系统包重绘固定样图；不发布原字体或安装介质。",
+      "links": [
+        {
+          "label": "原厂系统软件归档",
+          "url": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+          "action": "source"
+        },
+        {
+          "label": "原厂手册：Unicode 标准点阵",
+          "url": "https://dl.mitsubishielectric.com/dl/fa/document/manual/got/sh080530eng/sh080530engr.pdf#page=67",
+          "action": "reference"
+        },
+        {
+          "label": "原厂产品目录",
+          "url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/got/l08087eng/l08087engd.pdf#page=77",
+          "action": "reference"
+        },
+        {
+          "label": "原生字样与重绘说明",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mitsubishi-got1000-unicode.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-04"
+    }
+  },
+  {
+    "id": "mitsubishi_got1000_unicode_mincho_16",
+    "name": "三菱 GOT1000 · 16×16 明朝体",
+    "family": "三菱 GOT1000",
+    "width": 16,
+    "height": 16,
+    "cellWidth": 16,
+    "cellHeight": 16,
+    "scripts": [
+      "简体",
+      "繁体"
+    ],
+    "styles": [
+      "宋体 / 明朝"
+    ],
+    "uses": [
+      "设备界面"
+    ],
+    "specimen": "assets/specimens/mitsubishi_got1000_unicode_mincho_16.png",
+    "specimenWidth": 216,
+    "specimenHeight": 52,
+    "specimenSha256": "f5f345fcf5d1b424ad418656a6945b139af6a51b7e9405e99dbd504aff62b68c",
+    "text": "视野无限广，窗外有蓝天。\n視野無限廣，窗外有藍天。",
+    "asciiText": "0123456789 AaBb GgMm !?:+-.",
+    "sampleKind": "standard",
+    "sampleLabel": "GOT1000 Unicode Standard 原存 16×16 汉字、8×16 半角英数；日本地区字形。",
+    "coverage": "有效 Unicode 36,758 码位（36,721 非空、37 原生空白），完整 20,902 非空基本区汉字（含 GB2312 全部汉字）、95 个原机半角 ASCII；另 28,777 个共享占位不计有效字形。",
+    "missing": [],
+    "hanMissing": [],
+    "asciiMissing": [],
+    "asciiOrigin": "native",
+    "sourceUrl": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+    "sourceLabel": "三菱电机 GOT1000 原厂系统软件归档",
+    "licenseStatus": "未确认开放再分发授权",
+    "licenseNote": "仅展示固定短样图、原厂资料及重绘方法；不公开完整字体、固件、原始字模或转换 BDF。",
+    "provenance": "原厂 2006-10-23 GOT1000 Ver2 系统包的 GT11QVGA/FONT G1F16SLM.FON，在 2009 保存包 gt11 同名成员 gzip 解压后的 RAW 字节一致。手册区分 Unicode 2.1 Standard（12/16 点位图）、HQ、TrueType、Stroke、Windows 字体。GT11 为日本地区标准字形，不能据厂商国别认定独立字体设计者、设计年代或专为中国设计。",
+    "notes": "G1F16STM 与 G1F16SLM 在 20,902 个汉字逐字同形，合为一项（不主张所有非汉字符号同形）。Oct27 可得旧 BDF 库按共同汉字裁边比较最高 13/6356=0.2045%（KH 神楽坂 16）；另核 27 份后期或研究 BDF，未见更高重合；非现行全部270项字库完整比较。保留旧 D025 对 GBM/BGG 银行的排除结论，不与这里的 SLG/SLM 混淆。16 点明朝体虽为原机点阵，底层字形设计方法未证实；没有以现代轮廓字体取模。",
+    "layoutNote": "每行保留 16 点有效字框；中文全宽、英数 8 点半宽均为同银行原像素。原始 glyph 16 行 MSB，12 点保留前12行与高12/6位，16 点全16行与高16/8位。固定样图三行、间距2px，不借字、不缩放。",
+    "nativeEvidence": {
+      "summary": "G1F16SLM.FON 解压 1,442,464 B，Unicode 65536 项索引，保留 36,758 有效码位（37 原空白）并排除共享占位，全部 20,902 基本区汉字非空，95 ASCII。",
+      "sourceUrl": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+      "storageCell": [
+        16,
+        16
+      ],
+      "effectiveCell": [
+        16,
+        16
+      ],
+      "asciiStorageCell": [
+        8,
+        16
+      ],
+      "asciiEffectiveCell": [
+        8,
+        16
+      ],
+      "bitsPerPixel": 1,
+      "mappedUnicode": 36758,
+      "nonblankGlyphs": 36721,
+      "blankGlyphs": 37,
+      "basicHan": 20902,
+      "gb2312Han": 6763,
+      "nativeAscii": 95,
+      "sharedPlaceholderExcluded": 28777,
+      "sourceSha256": "19619d1a65b5d447c821899834285b2a9deb3eb8f49fb8d2180fe10630953e71"
+    },
+    "priority": 0,
+    "sourceIndex": 310,
+    "acquisitionGuide": {
+      "title": "获取方式",
+      "type": "source",
+      "steps": [],
+      "notice": "原厂资料页可查来源。用自行取得且解压字模校验匹配的系统包重绘固定样图；不发布原字体或安装介质。",
+      "links": [
+        {
+          "label": "原厂系统软件归档",
+          "url": "https://www.mitsubishielectric.co.jp/fa/download/software/detailsearch.page?kisyu=/got&mode=software&shiryoid=0000000255",
+          "action": "source"
+        },
+        {
+          "label": "原厂手册：Unicode 标准点阵",
+          "url": "https://dl.mitsubishielectric.com/dl/fa/document/manual/got/sh080530eng/sh080530engr.pdf#page=67",
+          "action": "reference"
+        },
+        {
+          "label": "原厂产品目录",
+          "url": "https://dl.mitsubishielectric.com/dl/fa/document/catalog/got/l08087eng/l08087engd.pdf#page=77",
+          "action": "reference"
+        },
+        {
+          "label": "原生字样与重绘说明",
+          "url": "https://github.com/legendtired/cn-bitmap/blob/main/docs/mitsubishi-got1000-unicode.md",
+          "action": "method"
+        }
+      ],
+      "checkedOn": "2026-12-04"
+    }
   }
 ];

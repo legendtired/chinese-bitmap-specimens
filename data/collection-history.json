@@ -345,6 +345,14 @@
       "ids": [
         "idec_windoi_nv2_16"
       ]
+    },
+    {
+      "sourceManifest": "release-mitsubishi-got1000.json",
+      "ids": [
+        "mitsubishi_got1000_unicode_gothic_12",
+        "mitsubishi_got1000_unicode_gothic_16",
+        "mitsubishi_got1000_unicode_mincho_16"
+      ]
     }
   ]
 }
