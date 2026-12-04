@@ -51,6 +51,8 @@ class Element {
   setAttribute(key,value){this.attributes[key]=String(value);if(key==='class')this.className=value;if(key==='id')this.id=value;}
   getAttribute(key){if(key==='class')return this.className;if(key==='id')return this.id;if(key.startsWith('data-'))return this.dataset[key.slice(5).replace(/-([a-z])/g,(_,letter)=>letter.toUpperCase())];return this.attributes[key]??null;}
   append(...children){for(const child of children){if(child.tagName==='#fragment')this.append(...child.children);else{this.children.push(child);child.parent=this;}}}
+  get parentElement(){return this.parent||null;}
+  insertBefore(child,before){if(child.parent)child.parent.children=child.parent.children.filter(x=>x!==child);const i=this.children.indexOf(before);this.children.splice(i<0?this.children.length:i,0,child);child.parent=this;}
   replaceChildren(...children){this._text='';this.children=[];this.append(...children);}
   addEventListener(type,handler){(this.listeners[type]??=[]).push(handler);}
   emit(type,values={}){const event={type,target:this,button:0,detail:1,clientX:0,clientY:0,preventDefault(){this.defaultPrevented=true;},...values};for(const handler of this.listeners[type]||[])handler(event);return event;}

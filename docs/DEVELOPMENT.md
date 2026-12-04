@@ -25,6 +25,13 @@ python3 scripts/workspace.py research-status --id gnu_unifont_16
 
 先检查已有改动。保留稳定 ID、像素、字宽、bearing、缺字及来源。
 
+## 首页搜索
+
+搜索全部公开目录，直接在浏览器计算，不加载网络 API。名称、家族、ID、已确认的别名与设备型号优先于风格、用途及来源文字；多个关键词必须同时命中。简繁归一仅用于检索，不修改原字样和元数据。字号支持 `16点`、`16px` 和 `16×16`；数字尺寸按实际字高或明确的字符尺寸匹配。英文长词容许一次拼写编辑或相邻交换。默认相关度，清空恢复原排序。
+此界面发布的可逆审计由 `scripts/check_search_release.py` 先运行现行搜索和控件检查，再精确还原到 GOT1000 发布节点执行所有历史检查。
+新增条目可在 `catalog.json` 添加可选 `aliases`（真实的其他名称）和 `searchKeywords`（可核实的品牌、型号、资源名等），或扩充 `app.js` 的 `searchAliasRules` 家族检索词；不要用比较对象或猜测作为别名。自定义查询可用 `?q=关键词` 分享。
+简繁字符映射由 ICU 76 Traditional-Simplified 的单字转换生成，采用 Unicode/ICU 许可，见 `third_party/ICU_SEARCH_LICENSE.txt`。这是搜索归一化数据而非原字样资源。
+
 ## 元数据
 
 - 普通条目按字符框高筛选，ppem、设计尺寸和墨迹另记。

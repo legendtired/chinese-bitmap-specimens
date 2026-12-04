@@ -62,3 +62,14 @@ dialog{padding:0;overflow:hidden;max-height:85vh;max-height:85dvh}dialog[open]{d
   .site-header{align-items:flex-start}
   .header-actions{width:100%;margin-left:0}
 }
+
+/* Same subtle capsule search treatment as the private preview; search remains visible on mobile. */
+.catalog-search{position:relative;display:block;min-width:0;margin:0 0 24px}
+.catalog-search input{width:100%;min-width:0;min-height:var(--control-height);padding:8px 34px 8px 13px;border:1px solid transparent;border-radius:var(--control-radius);background:var(--control-bg);font:inherit;font-size:13px;color:var(--control-text);box-sizing:border-box}
+.catalog-search input::placeholder{color:var(--muted)}
+.catalog-search input::-webkit-search-cancel-button{display:none}
+.catalog-search input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.catalog-search #search-clear{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:30px;height:30px;min-height:0;padding:0;border:0;background:transparent;color:var(--muted);font-size:21px;line-height:1;border-radius:50%}
+.catalog-search #search-clear:hover{background:var(--control-hover)}
+@media(max-width:700px){.catalog-search{margin:0 0 12px}.catalog-search input{font-size:16px;min-height:42px}.catalog-search #search-clear{width:34px;height:34px}}
+@media(forced-colors:active){.catalog-search input{border-color:CanvasText}}
