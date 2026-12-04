@@ -13,6 +13,9 @@ try {
  const count=async(expected)=>{await page.waitForFunction(n=>document.querySelectorAll('.specimen').length===n,expected);assert.equal(await cards.count(),expected);};
  await count(273);
  assert.equal(await input.evaluate(e=>e.closest('aside').id),'filters');
+ const searchRect=await input.boundingBox(),familyRect=await page.locator('#family').boundingBox();
+ assert(Math.abs(searchRect.y-familyRect.y)<1,'Search/family top edges must align');
+ assert(Math.abs(searchRect.height-familyRect.height)<1,'Search/family heights must match');
  await input.fill('諾基亞12點');await count(1);assert.match(await cards.first().innerText(),/Nokia DCT3/);
  assert.equal(await page.locator('#sort').inputValue(),'relevance');
  await page.locator('#search-clear').click();await count(273);assert.equal(await page.locator('#sort').inputValue(),'recommended');
